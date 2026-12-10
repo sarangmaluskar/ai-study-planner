@@ -1,0 +1,9 @@
+{
+  "subjects": [
+    {"name": "Mathematics", "exam_date": "2027-01-12", "difficulty": 5, "hours_needed": 20, "priority": 5},
+    {"name": "Physics", "exam_date": "2027-01-15", "difficulty": 4, "hours_needed": 16, "priority": 4},
+    {"name": "History", "exam_date": "2027-01-20", "difficulty": 2, "hours_needed": 8, "priority": 2}
+  ],
+  "availability": {"mon": 2, "tue": 2, "wed": 2, "thu": 2, "fri": 1.5, "sat": 3, "sun": 3},
+  "max_session_hours": 1.5
+}
